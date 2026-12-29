@@ -1,5 +1,7 @@
 I'm a software engineer with broad interests. I mostly build AI agent systems these days or use them to realize ideas. I also like measuring them. On the side I study psychology, because I'm curious how people and machines think and decide and where they differ. And also how does consciousness work, please?
 
+In my work life I did a lot of things, from propriertary C crypto implementations, to conformance testing products for the V2G market. Now I lead the AI transformation of the company and the software engineering work in a controlled, measured way.
+
 Here are some things I made in my own time: a [modular factory for AI agent teams](https://github.com/otherland223/vegapunk), a [test bench for AI code reviewers](https://github.com/otherland223/agentic-pr-review-lab), a [trade-fair app](https://github.com/otherland223/leadfair), a [daily news page](https://github.com/otherland223/newsroom), a [tool to keep track of many coding agents](https://github.com/otherland223/herdr-meta), a [model that talks like Tom Bombadil](https://github.com/otherland223/tom), an [agent that finds its way through a Game Boy game](https://github.com/otherland223/ash), an [AI that plays story games while you watch and steer](https://github.com/otherland223/backseat) and [small studies on how people and agents behave](https://github.com/otherland223/emerald-works).
 
 [LinkedIn](https://linkedin.com/in/moritz-klass-719087138)
